@@ -1,0 +1,16 @@
+[project]
+name = "cinebot-agentic-rag"
+version = "0.1.0"
+description = "Evaluation finale IIBDCC : agent RAG agentique (LangGraph) - CineBot, assistant cinema"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain",
+    "langchain-ollama",
+    "langchain-huggingface",
+    "langchain-text-splitters",
+    "sentence-transformers",
+    "langgraph",
+]
+
+[tool.uv]
+package = false

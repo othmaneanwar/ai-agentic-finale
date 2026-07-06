@@ -1,0 +1,239 @@
+Title: The Matrix
+Year: 1999
+Director: Lana Wachowski, Lilly Wachowski
+Genres: Sci-Fi, Action
+Cast: Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss
+Rating: 8.7
+Summary: A computer programmer discovers that the world he knows is a simulation controlled by machines, and joins a small group of rebels fighting to free humanity from it.
+Themes: reality vs illusion, free will, rebellion against control, man vs machine
+Similar: Inception, Ghost in the Shell, The Thirteenth Floor
+===
+Title: Inception
+Year: 2010
+Director: Christopher Nolan
+Genres: Sci-Fi, Thriller
+Cast: Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page
+Rating: 8.8
+Summary: A skilled thief who steals secrets from people's dreams is offered a chance to have his criminal record erased if he can plant an idea into a target's subconscious instead.
+Themes: dreams vs reality, guilt and grief, layered storytelling
+Similar: The Matrix, Interstellar, Shutter Island
+===
+Title: Interstellar
+Year: 2014
+Director: Christopher Nolan
+Genres: Sci-Fi, Drama
+Cast: Matthew McConaughey, Anne Hathaway, Jessica Chastain
+Rating: 8.7
+Summary: With Earth becoming uninhabitable, a former pilot leads a crew of astronauts through a wormhole in search of a new home for humanity, at great personal cost to his family.
+Themes: love across time and space, sacrifice, survival of humanity
+Similar: Inception, Gravity, The Martian
+===
+Title: The Shawshank Redemption
+Year: 1994
+Director: Frank Darabont
+Genres: Drama
+Cast: Tim Robbins, Morgan Freeman
+Rating: 9.3
+Summary: A banker wrongly convicted of murder forms an unlikely friendship with a fellow inmate over decades in prison, while quietly planning his escape.
+Themes: hope, friendship, perseverance, redemption
+Similar: The Green Mile, Escape from Alcatraz, A Prophet
+===
+Title: Forrest Gump
+Year: 1994
+Director: Robert Zemeckis
+Genres: Drama, Comedy
+Cast: Tom Hanks, Robin Wright
+Rating: 8.8
+Summary: A slow-witted but kind-hearted man from Alabama recounts how he unwittingly influenced several defining moments in 20th-century American history.
+Themes: destiny, innocence, love, resilience
+Similar: Big Fish, The Curious Case of Benjamin Button
+===
+Title: The Godfather
+Year: 1972
+Director: Francis Ford Coppola
+Genres: Crime, Drama
+Cast: Marlon Brando, Al Pacino, James Caan
+Rating: 9.2
+Summary: The aging patriarch of an organized crime dynasty transfers control of his empire to his reluctant youngest son, who is drawn deeper into the family business.
+Themes: power, family loyalty, corruption, legacy
+Similar: The Godfather Part II, Goodfellas, Scarface
+===
+Title: Pulp Fiction
+Year: 1994
+Director: Quentin Tarantino
+Genres: Crime, Thriller
+Cast: John Travolta, Samuel L. Jackson, Uma Thurman
+Rating: 8.9
+Summary: The lives of two hitmen, a boxer, a gangster's wife, and a pair of diner bandits intertwine in a series of non-linear, darkly comic crime stories.
+Themes: redemption, chance and fate, nonlinear storytelling
+Similar: Reservoir Dogs, Kill Bill, Snatch
+===
+Title: The Dark Knight
+Year: 2008
+Director: Christopher Nolan
+Genres: Action, Crime
+Cast: Christian Bale, Heath Ledger, Aaron Eckhart
+Rating: 9.0
+Summary: Batman faces his greatest psychological and physical test when the Joker unleashes chaos on Gotham City, forcing Batman to confront how far he'll go to stop him.
+Themes: chaos vs order, moral compromise, heroism
+Similar: Batman Begins, The Dark Knight Rises, Joker
+===
+Title: Titanic
+Year: 1997
+Director: James Cameron
+Genres: Romance, Drama
+Cast: Leonardo DiCaprio, Kate Winslet
+Rating: 7.9
+Summary: A penniless artist and a young aristocrat fall in love aboard the ill-fated RMS Titanic during its doomed maiden voyage in 1912.
+Themes: class divide, sacrifice, doomed love
+Similar: La La Land, The Notebook, Pearl Harbor
+===
+Title: Jurassic Park
+Year: 1993
+Director: Steven Spielberg
+Genres: Adventure, Sci-Fi
+Cast: Sam Neill, Laura Dern, Jeff Goldblum
+Rating: 8.2
+Summary: Scientists clone dinosaurs to populate an ambitious theme park, but when the park's systems fail, visitors must survive being hunted by the very creatures they came to see.
+Themes: hubris of science, nature vs control, survival
+Similar: Jurassic World, King Kong, The Lost World
+===
+Title: The Lion King
+Year: 1994
+Director: Roger Allers, Rob Minkoff
+Genres: Animation, Family
+Cast: Matthew Broderick, James Earl Jones, Jeremy Irons
+Rating: 8.5
+Summary: A young lion prince flees his kingdom after his father's murder, only to learn that he must return and reclaim his throne from his treacherous uncle.
+Themes: coming of age, responsibility, the cycle of life
+Similar: Coco, Hamlet, Kimba the White Lion
+===
+Title: Toy Story
+Year: 1995
+Director: John Lasseter
+Genres: Animation, Comedy, Family
+Cast: Tom Hanks, Tim Allen
+Rating: 8.3
+Summary: A cowboy doll's world is turned upside down when a flashy new spaceman toy arrives and threatens to replace him as his owner's favorite, forcing the two to learn to work together.
+Themes: friendship, jealousy, belonging, growing up
+Similar: Toy Story 2, A Bug's Life, The Brave Little Toaster
+===
+Title: Spirited Away
+Year: 2001
+Director: Hayao Miyazaki
+Genres: Animation, Fantasy
+Cast: Rumi Hiiragi, Miyu Irino
+Rating: 8.6
+Summary: A young girl wanders into a mysterious spirit world and must work in a bathhouse for gods to find a way to rescue her parents, who have been turned into pigs.
+Themes: coming of age, greed, identity, courage
+Similar: My Neighbor Totoro, Coraline, Howl's Moving Castle
+===
+Title: The Fellowship of the Ring
+Year: 2001
+Director: Peter Jackson
+Genres: Fantasy, Adventure
+Cast: Elijah Wood, Ian McKellen, Viggo Mortensen
+Rating: 8.9
+Summary: A young hobbit inherits a powerful ring and must journey with a fellowship of companions to destroy it before a dark lord can use it to conquer Middle-earth.
+Themes: good vs evil, fellowship, the corrupting nature of power
+Similar: The Two Towers, The Hobbit, The Chronicles of Narnia
+===
+Title: Harry Potter and the Sorcerer's Stone
+Year: 2001
+Director: Chris Columbus
+Genres: Fantasy, Family
+Cast: Daniel Radcliffe, Rupert Grint, Emma Watson
+Rating: 7.6
+Summary: An orphaned boy discovers on his eleventh birthday that he is a wizard and is whisked away to a magical school, where he begins to uncover the truth about his parents' deaths.
+Themes: belonging, friendship, good vs evil, self-discovery
+Similar: Fantastic Beasts, Percy Jackson, The Chronicles of Narnia
+===
+Title: Get Out
+Year: 2017
+Director: Jordan Peele
+Genres: Horror, Thriller
+Cast: Daniel Kaluuya, Allison Williams
+Rating: 7.7
+Summary: A young Black man visiting his white girlfriend's family estate uncovers a disturbing secret hidden beneath their seemingly welcoming hospitality.
+Themes: racism, identity, hidden horror in the everyday
+Similar: Us, The Stepford Wives, Parasite
+===
+Title: The Shining
+Year: 1980
+Director: Stanley Kubrick
+Genres: Horror
+Cast: Jack Nicholson, Shelley Duvall
+Rating: 8.4
+Summary: A writer takes a job as the winter caretaker of an isolated hotel, where the building's sinister presence slowly drives him into a murderous madness.
+Themes: isolation, madness, family trauma
+Similar: Doctor Sleep, The Overlook, Rosemary's Baby
+===
+Title: Parasite
+Year: 2019
+Director: Bong Joon-ho
+Genres: Thriller, Drama
+Cast: Song Kang-ho, Lee Sun-kyun, Cho Yeo-jeong
+Rating: 8.6
+Summary: A poor family cons its way into working for a wealthy household, but their scheme spirals into unexpected and violent consequences as class tensions boil over.
+Themes: class inequality, deception, social satire
+Similar: Get Out, Snowpiercer, The Handmaiden
+===
+Title: La La Land
+Year: 2016
+Director: Damien Chazelle
+Genres: Romance, Musical
+Cast: Ryan Gosling, Emma Stone
+Rating: 8.0
+Summary: An aspiring actress and a passionate jazz musician fall in love in Los Angeles while pursuing their competing dreams, forcing them to choose between love and ambition.
+Themes: ambition vs love, dreams, nostalgia
+Similar: Whiplash, Titanic, The Artist
+===
+Title: Mad Max: Fury Road
+Year: 2015
+Director: George Miller
+Genres: Action, Adventure
+Cast: Tom Hardy, Charlize Theron
+Rating: 8.1
+Summary: In a desert wasteland, a drifter teams up with a rebellious warrior to help a group of escaped captives outrun a tyrannical warlord across the wastelands.
+Themes: survival, freedom, redemption
+Similar: The Road Warrior, Dune, Waterworld
+===
+Title: The Silence of the Lambs
+Year: 1991
+Director: Jonathan Demme
+Genres: Thriller, Crime
+Cast: Jodie Foster, Anthony Hopkins
+Rating: 8.6
+Summary: A young FBI trainee seeks the help of an imprisoned cannibalistic psychiatrist to catch another serial killer who is on the loose.
+Themes: fear, manipulation, the nature of evil
+Similar: Se7en, Zodiac, Hannibal
+===
+Title: Coco
+Year: 2017
+Director: Lee Unkrich
+Genres: Animation, Family
+Cast: Anthony Gonzalez, Gael Garcia Bernal
+Rating: 8.4
+Summary: A young boy who dreams of becoming a musician is accidentally transported to the Land of the Dead, where he must uncover his family's forgotten musical history.
+Themes: family, memory, following your passion
+Similar: The Lion King, Encanto, The Book of Life
+===
+Title: Saving Private Ryan
+Year: 1998
+Director: Steven Spielberg
+Genres: War, Drama
+Cast: Tom Hanks, Matt Damon, Vin Diesel
+Rating: 8.6
+Summary: Following the D-Day invasion, a squad of American soldiers is sent behind enemy lines to find and bring home a paratrooper whose brothers have all been killed in action.
+Themes: sacrifice, brotherhood, the cost of war
+Similar: Band of Brothers, Dunkirk, 1917
+===
+Title: Whiplash
+Year: 2014
+Director: Damien Chazelle
+Genres: Drama, Music
+Cast: Miles Teller, J.K. Simmons
+Rating: 8.5
+Summary: A driven young jazz drummer at a prestigious music conservatory pushes himself to the breaking point under the abusive mentorship of a ruthless instructor.
+Themes: obsession, ambition, the price of greatness
+Similar: La La Land, Black Swan, The Social Network
